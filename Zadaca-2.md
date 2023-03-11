@@ -8,6 +8,7 @@
 |2.5|Pretpostavke i ovisnost|Software ovisi o trenutnim sustavima koji bi se u budućnosti mogli mijenjati. |
 
 
+Funkcionalni zahtjevi
 
 
 |Identifikator|1|

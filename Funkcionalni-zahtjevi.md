@@ -41,7 +41,7 @@
 |Identifikator|6|
 |----|---------------|
 |Zahtjev |Software mora imati mogućnost unosa studenata koji nisu ostvarili uvjete za potpis| 
-|Obrazloženje|Nastavnik mora moći unjeti sve studente koji nisu ostvarili uvjete za potpis.|
+|Obrazloženje|Software mora automatski moći unjeti sve studente koji nisu ostvarili uvjete za potpis.|
 |Način provjere|Provjera unesenih studenata|
 |Prioritet|4|
 |Izvor/porijeklo|Korisnički zahtjev|

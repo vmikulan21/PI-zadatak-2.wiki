@@ -7,5 +7,5 @@
 |2.4.|Ograničenja|hardverska ograničenja,interakcija s postojećim i potencijalno zastarjelim sustavima|
 |2.5.|Pretpostavke i ovisnost|Software ovisi o trenutnim sustavima koji bi se u budućnosti mogli mijenjati. |
 |2.6|Ostalo||
-|3.|Funkcionalni zahtjevi| Software mora biti siguran i zaštićen da nemoze bilo tko pristupiti sustavu. Sustav mora biti jednostavan za korištenje i omogućiti olakšano evidentiranje studenata,unošenje bodova i unošenje ocjena. Software treba omogućiti nastavnicima kolegija Programsko inžinjerstvo da se prijave u sustav,unose,evidentiraju i ocjenjuju studente na tom kolegiju.
+|3.|Funkcionalni zahtjevi| Software mora biti siguran da nemoze bilo tko pristupiti sustavu. Sustav mora biti jednostavan za korištenje i omogućiti olakšano evidentiranje studenata,unošenje bodova i unošenje ocjena. Software treba omogućiti nastavnicima kolegija Programsko inžinjerstvo da se prijave u sustav,unose,evidentiraju i ocjenjuju studente na tom kolegiju.
 

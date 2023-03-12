@@ -32,8 +32,8 @@
 
 |Identifikator|5|
 |----|---------------|
-|Zahtjev |Software mora imati mogućnost unosa predložene ocjene za svakog studenta koji je ostvario uvjete za ocjenu| 
-|Obrazloženje|Nastavnik mora moći unjeti predloženu ocjenu za svakog studenta koji je ostvario uvjete za ocjenu. Treba prikazati nastavnika koji je unosio predloženu ocjenu. Studenti su poredani po ocjeni od najviše ocjene do najmanje ocjene.|
+|Zahtjev |Software mora imati mogućnost automatsog unosa predložene ocjene za svakog studenta koji je ostvario uvjete za ocjenu| 
+|Obrazloženje|Sustav mora moći automatski unjeti predloženu ocjenu za svakog studenta koji je ostvario uvjete za ocjenu.Studenti su poredani po ocjeni od najviše ocjene do najmanje ocjene.|
 |Način provjere|Provjera unesene ocjene, provjera ostvarenih uvjeta za ocjenu|
 |Prioritet|3|
 |Izvor/porijeklo|Korisnički zahtjev|
